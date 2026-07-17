@@ -1,0 +1,52 @@
+JAKKA  MANASA  
+manasamanu1775857@gmail.com  | (+91) 8688443781  
+h Ʃ ps://por ƞ olio-site-cxkv.vercel.app/  
+               h Ʃ ps://github.com/jakkamanasa5614   h Ʃ ps://www.linkedin.com/in/jakka-manasa-385403281/  
+SUMMARY  
+Final-year B.Tech Computer Science student with strong hands-on experience in full stack web development. Skilled in building 
+responsive and scalable applica Ɵ ons using React, Node.js, Express, and MongoDB. Passionate about problem-solving, learning 
+new technologies, and contribu Ɵ ng to real-world so Ō ware solu Ɵ ons in startup and corporate environments.  
+SKILLS  
+   Programming Languages :  Python (Intermediate), Java & C (Basics),    
+   Frontend :  HTML, CSS,   JavaScript, Tailwind CSS,   Bootstrap  
+   Backend :  Node.js, Express.js  
+   Databases:  MySQL, MongoDB, Firebase  
+   DSA :  Python  
+   Cloud:  AWS (Basics)  
+   Tools & Pla ƞ orms:  Git, GitHub, VS Code  
+   API integra Ɵ ons :  Postman  
+   Produc Ɵ vity and Data tools :  Excel  
+ 
+EDUCATION    
+   HITAM | B.Tech – CSE                                                                                             CGPA : 9.2 | 2022-2026  
+   XII | Narayana Junior College, Bachupally                                                          MARKS : 982 | 2020-2022  
+   X | Vishakha High School                                                                                       CGPA : 10.0 |2020  
+ 
+PROJECTS  
+   AGRICONNECT – SMART FARMING PLATFORM (Major Project, Jan – Dec 2025)  : Flutter, Firebase, TensorFlow Lite, ESP32, 
+Node.js,  Express.js  –  Developed  a  comprehensive  smart  farming  application  integrating  four  modules:  (1)  Crop 
+Marketplace for farmers to sell produce directly to customers, (2) Seed Barter System for exchanging seeds with other 
+farmers, (3) IoT-based Animal Repellent System using ESP32 for field protection, and (4) AI-based Plant Disease Detection 
+using TFLite for early disease identification. Implemented role-based access (Farmer/Customer), real-time notifications, 
+and Firebase authentication for seamless user experience. 
+   TRACK MY BUS – A Real-Time College Bus Tracking System : (August 2024)       Technologies Used: HTML &CSS, 
+Express.js, MongoDB, React.js, WebSockets Developed a real-time bus tracking system enabling drivers to update live 
+locations and passengers to track routes and arrival times.Improved transportation efficiency by providing accurate live 
+tracking and ETA information to users 
+   STATISTICAL ANALYSIS USING EXCEL :   (May 2024)Technologies Used:  MSExcel, Data Analysis   
+Performed  sta Ɵ s Ɵ cal  analysis  on  student  performance  datasets  and  MT  cars  dataset.Compared  datasets  to  derive 
+meaningful insights using descrip Ɵ ve sta Ɵ s Ɵ cs and visual analysis.  
+    AMBULANCE TRACKING SYSTEM  :  (January 2024)  Java, Android Studio, Firebase. Developed a working prototype of a   
+vehicle tracking system focused on emergency ambulance services. Designed and implemented the frontend using Android    
+Studio and integrated real- Ɵ me data storage with Firebase.  
+ 
+ 
+CERTIFICATIONS  
+   Cryptography I – Stanford University   –  (Coursera, Apr 2025)   
+   Prompt Engineering for Everyone – IBM Developer Skills Network  (Cogni Ɵ veClass.ai, Aug 2025)   
+   Front-End Development with HTML5 & CSS3   – (TASK, 2023)  
+   Build Your Own Responsive & Sta Ɵ c Website  – (2024)  
+   Bootstrap Course Comple Ɵ on   –  (2024)  
+   Java Founda Ɵ ons  – (2023)  
+   Python Fundamentals  – (2023)  
+   Database Programming with SQL  – (2024)  
